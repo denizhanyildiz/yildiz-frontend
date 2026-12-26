@@ -1,136 +1,44 @@
-/* 2) Projeler */
-.page-projeler {
-}
+.project { padding-bottom: clamp(3.5rem, 8vw, 7rem); }
+.project-head { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem var(--gap); flex-wrap: wrap; border-top: 2px solid var(--ink); padding-top: 1.75rem; }
+.project-head h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+.project-head p { margin: .6rem 0 0; color: var(--muted); }
+.project-head dl { margin: 0; display: flex; gap: 2.5rem; }
+.project-head dt { color: var(--muted); font-size: .95rem; }
+.project-head dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
 
-.projects {
-  display: grid;
-  grid-template-columns: repeat(1, minmax(0, 1fr));
-  gap: 1rem;
-}
-
-/* (Eski) küçük görseller bloğu – gerekirse başka sayfalarda kullanılıyor olabilir */
-.project-images {
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: .75rem;
-}
-.project-images .images-row { display: flex; gap: .5rem; }
-.project-images img {
-  width: 80px; height: 60px; object-fit: cover; border-radius: .5rem;
-}
-
-.nav-btn {
-  background: rgba(0,0,0,0.5);
-  border: none;
-  color: #fff;
-  cursor: pointer;
-  padding: .3rem;
-  border-radius: 50%;
-  position: absolute; top: 50%; transform: translateY(-50%);
-}
-
-.thumb-btn {
-  border: 0; padding: 0; background: transparent; line-height: 0;
-  border-radius: .5rem; overflow: hidden; cursor: pointer;
-}
-.thumb-btn img { display: block; }
-
-/* ------- LIGHTBOX ------- */
-.lightbox-overlay {
-  position: fixed; inset: 0; background: rgba(0,0,0,.95);
-  display: flex; align-items: center; justify-content: center; z-index: 60;
-}
-.lightbox-img {
-  max-width: 92vw; max-height: calc(100vh - 10rem); object-fit: contain;
-  border-radius: .6rem; box-shadow: 0 10px 30px rgba(0,0,0,.5);
-}
-.lightbox-iframe {
-  width: min(92vw, 1200px);
-  height: min(86vh, 675px); /* 16:9'a yakın */
-  border: 0; border-radius: .6rem; box-shadow: 0 10px 30px rgba(0,0,0,.5);
-  background: #000;
-}
-.lightbox-close {
-  position: absolute; top: 14px; right: 14px;
-  background: rgba(255,255,255,.1); color: #fff; border: 0;
-  border-radius: .5rem; padding: .4rem .5rem; cursor: pointer;
-}
-.lightbox-nav {
-  position: absolute; top: 50%; transform: translateY(-50%);
-  background: rgba(255,255,255,.1); color: #fff; border: 0;
-  border-radius: 999px; padding: .45rem; cursor: pointer;
-}
-.lightbox-nav.prev { left: 12px; }
-.lightbox-nav.next { right: 12px; }
-.lightbox-counter {
-  position: absolute; bottom: 14px; left: 50%; transform: translateX(-50%);
-  color: #fff; font-size: .9rem; background: rgba(255,255,255,.12);
-  padding: .25rem .5rem; border-radius: .4rem;
-}
-.lightbox-content {
-  display: flex; flex-direction: column; align-items: center;
-  max-width: 92vw; max-height: 86vh; gap: .75rem;
-}
-.lightbox-caption {
-  text-align: center; color: #fff; max-width: 80%; margin-top: .5rem;
-}
-.lightbox-caption h4 { margin: 0 0 .25rem; font-size: 1.3rem; font-weight: 600; }
-.lightbox-caption p {
-  color: #fff !important; margin: 0; font-size: .95rem; line-height: 1.4; opacity: .9;
-}
-
-/* Video küçük resminde oynat rozeti */
-.thumb-video { position: relative; }
-.thumb-video .play-badge {
-  position: absolute; inset: 0; display: grid; place-items: center;
-  font-size: 18px; line-height: 1;
-  background: radial-gradient(transparent 55%, rgba(0,0,0,.35));
-  color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,.6); pointer-events: none;
-}
-
-/* ------- KART İÇİ KAYDIRILABİLİR MEDYA ŞERİDİ ------- */
-.project-strip { position: relative; margin-top: .9rem; }
+/* Fotoğraflar kendi oranlarında, eşit yükseklikte ve ekran kenarına kadar uzanır */
+.project-strip { position: relative; margin-top: 2rem; }
 .strip-row {
-  display: flex; gap: .5rem; overflow-x: auto; scroll-snap-type: x proximity;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px;
+  --edge: max(1.25rem, calc((100vw - 1280px) / 2));
+  display: flex; gap: .75rem; overflow-x: auto; scrollbar-width: none;
+  padding-inline: var(--edge); scroll-padding-inline: var(--edge); scroll-snap-type: x proximity;
 }
 .strip-row::-webkit-scrollbar { display: none; }
-.strip-row .thumb-btn { flex: none; scroll-snap-align: start; width: 96px; height: 72px; border-radius: .6rem; }
-.strip-row .thumb-btn img { width: 100%; height: 100%; object-fit: cover; }
-@media (max-width: 480px) { .strip-row .thumb-btn { width: 28vw; height: 22vw; } }
+.thumb-btn { position: relative; flex: none; height: clamp(280px, 44vw, 520px); padding: 0; border: 0; background: var(--concrete); border-radius: var(--radius); overflow: hidden; cursor: zoom-in; scroll-snap-align: start; }
+.thumb-btn:focus-visible { outline-offset: -4px; }
+.thumb-btn img { height: 100%; width: auto; max-width: none; transition: opacity .2s; }
+.thumb-btn:hover img { opacity: .88; }
+.play-badge { position: absolute; inset: 0; margin: auto; width: 68px; height: 68px; display: grid; place-items: center; padding-left: 4px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 1.3rem; pointer-events: none; }
 
-.strip-nav {
-  display: none; position: absolute; top: 50%; transform: translateY(-50%); z-index: 2;
-  width: 32px; height: 32px; border: 0; border-radius: 999px; place-items: center;
-  background: rgba(15, 46, 37, .75); color: #fff; cursor: pointer;
-}
-.strip-nav.prev { left: 4px; }
-.strip-nav.next { right: 4px; }
-.strip-nav:hover { background: rgba(15, 46, 37, .95); }
-@media (hover: hover) and (min-width: 720px) { .strip-nav { display: grid; } }
+.strip-nav { display: none; position: absolute; top: 50%; translate: 0 -50%; z-index: 2; width: 52px; height: 52px; place-items: center; padding: 0; border: 0; border-radius: var(--radius); background: var(--paper); color: var(--ink); cursor: pointer; transition: background .2s, color .2s; }
+.strip-nav:hover { background: var(--ink); color: #fff; }
+.strip-nav.prev { inset-inline-start: 1.25rem; }
+.strip-nav.next { inset-inline-end: 1.25rem; }
+@media (hover: hover) and (min-width: 720px) { .strip-nav:not([hidden]) { display: grid; } }
 
-/* Lightbox: küçük ekranlar */
-@media (max-width: 640px) {
-  .lightbox-nav { padding: .35rem; top: auto; bottom: 14px; transform: none; background: rgba(255, 255, 255, .18); }
-  .lightbox-nav.prev { left: 14px; }
-  .lightbox-nav.next { right: 14px; }
-  .lightbox-close { top: 10px; right: 10px; padding: .55rem; }
-  .lightbox-img { max-width: 100vw; max-height: calc(100vh - 12rem); border-radius: 0; }
-  .lightbox-iframe { width: 100vw; height: 56vw; border-radius: 0; }
-  .lightbox-caption { max-width: 92%; }
-  .lightbox-caption h4 { font-size: 1.1rem; }
-}
-
-@media (min-width: 720px) {
-  .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-.project-card { padding: 1.4rem; transition: box-shadow .25s; }
-.project-card:hover { box-shadow: 0 16px 36px rgba(11, 36, 28, .14); }
-.project-dates { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-size: .88rem; color: var(--muted); }
-.project-dates strong { color: var(--green-700); }
-.project-card h3 { margin: .2rem 0 .5rem; font-size: 1.35rem; }
-.project-card p { color: var(--muted); }
-
+/* Tam ekran görüntüleyici */
+.lightbox-overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: rgba(20, 25, 31, .97); color: #fff; }
+.lightbox-content { display: flex; flex-direction: column; align-items: center; gap: 1rem; max-width: 92vw; }
+.lightbox-caption { text-align: center; }
+.lightbox-caption h4 { margin: 0; font-size: 1.15rem; font-weight: 600; }
+.lightbox-caption p { margin: .2rem 0 0; color: #b9c1c9; font-size: 1rem; }
+.lightbox-img { max-width: min(92vw, 1100px); max-height: calc(100svh - 12rem); object-fit: contain; }
+.lightbox-iframe { width: min(92vw, 1100px); aspect-ratio: 16 / 9; max-height: calc(100svh - 12rem); border: 0; background: #000; }
+.lightbox-close, .lightbox-nav { position: absolute; z-index: 1; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: var(--radius); background: #343d47; color: #fff; cursor: pointer; }
+.lightbox-close:hover, .lightbox-nav:hover { background: var(--accent); }
+.lightbox-close { top: 1rem; inset-inline-end: 1rem; }
+.lightbox-nav { top: 50%; translate: 0 -50%; }
+.lightbox-nav.prev { inset-inline-start: 1rem; }
+.lightbox-nav.next { inset-inline-end: 1rem; }
+.lightbox-counter { position: absolute; bottom: 1.25rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 720px) { .lightbox-nav { top: auto; bottom: 1rem; translate: none; } .lightbox-caption { padding-inline: 3rem; } }

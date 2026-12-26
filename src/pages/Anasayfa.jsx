@@ -1,85 +1,102 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { HardHat, Sprout, Cpu, ArrowRight } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import Seo from '../components/Seo.jsx';
-import Reveal from '../components/Reveal.jsx';
+import BuildingReveal from '../components/BuildingReveal.jsx';
+import { usePath } from '../routes.js';
 import '../styles/anasayfa.css';
-import { useTranslation } from "react-i18next";
 
-const services = [
-  { key: 'construction', Icon: HardHat },
-  { key: 'agriculture', Icon: Sprout },
-  { key: 'technology', Icon: Cpu },
+const services = ['construction', 'agriculture', 'technology'];
+
+// w/h: fotoğrafın gerçek ölçüsü; sıra kırpılmadan eşit yüksekliğe oturur.
+const stages = [
+  { key: 'structure', src: '/projects/besevler/6.webp', w: 945, h: 1364 },
+  { key: 'facade', src: '/projects/besevler/4.webp', w: 945, h: 938 },
+  { key: 'finished', src: '/projects/besevler/2.webp', w: 899, h: 1339 },
 ];
+const seasons = [
+  { key: 'spring', src: '/projects/tarim/7.webp', w: 1400, h: 654 },
+  { key: 'summer', src: '/projects/tarim/5.webp', w: 1050, h: 1400 },
+  { key: 'winter', src: '/projects/tarim/8.webp', w: 654, h: 1400 },
+];
+
+function PhotoRow({ photos, prefix, title, t }) {
+  return (
+    <div className="photo-row">
+      {photos.map(({ key, src, w, h }) => (
+        <figure key={key} style={{ '--ratio': w / h }}>
+          <img src={src} width={w} height={h} alt={`${title}: ${t(`${prefix}.${key}`)}`} loading="lazy" />
+          <figcaption>{t(`${prefix}.${key}`)}</figcaption>
+        </figure>
+      ))}
+    </div>
+  );
+}
 
 export default function Anasayfa() {
   const { t } = useTranslation();
+  const path = usePath();
+  const phone = t('contact.phoneNumber');
+  const tel = `tel:${phone.replace(/\s/g, '')}`;
 
   return (
     <main className="page-anasayfa">
-      <Seo />
+      <Seo page="home" />
       <section className="hero">
-        <div className="container hero-inner">
-          <div className="hero-text">
-            <span className="eyebrow">{t("hero.eyebrow")}</span>
-            <h1>{t("brand")}</h1>
-            <p>{t("yildizDescription")}</p>
-            <div className="quick">
-              <Link className="btn btn-gold" to="/projeler">{t("hero.cta")} <ArrowRight size={18} aria-hidden="true" /></Link>
-              <Link className="btn btn-ghost" to="/iletisim">{t("hero.cta2")}</Link>
-            </div>
-          </div>
-          <div className="hero-logo">
-            <img src="/logo.png" alt={t("common.logoAlt")} />
+        <div className="hero-text">
+          <h1>{t('hero.title')}</h1>
+          <p>{t('hero.text')}</p>
+          <div className="quick">
+            <Link className="btn btn-primary" to={path('contact')}>{t('hero.cta')}</Link>
+            <a className="text-link" dir="ltr" href={tel}>{phone}</a>
           </div>
         </div>
+        <figure className="hero-photo">
+          <BuildingReveal alt={t('projects.project1.title')} />
+          <figcaption>{t('hero.caption')}</figcaption>
+        </figure>
       </section>
 
-      <Reveal as="section" className="container section">
-        <h2 className="section-title">{t("mainJobs")}</h2>
-        <div className="services">
-          {services.map(({ key, Icon }) => (
-            <article key={key} className="service card">
-              <span className="service-icon"><Icon size={26} aria-hidden="true" /></span>
-              <h3>{t(`services.${key}.title`)}</h3>
-              <p>{t(`services.${key}.desc`)}</p>
-            </article>
-          ))}
-        </div>
-      </Reveal>
+      <section className="container services" aria-label={t('mainJobs')}>
+        {services.map((key) => (
+          <div key={key}>
+            <h2>{t(`services.${key}.title`)}</h2>
+            <p>{t(`services.${key}.desc`)}</p>
+          </div>
+        ))}
+      </section>
 
-      <Reveal as="section" className="container section">
-        <h2 className="section-title">{t("process.title")}</h2>
-        <ol className="steps">
-          {t("process.steps", { returnObjects: true }).map((step, i) => (
-            <li key={i} className="step card">
-              <span className="step-no">{i + 1}</span>
-              <h3>{step.title}</h3>
-              <p>{step.desc}</p>
-            </li>
-          ))}
-        </ol>
-      </Reveal>
-
-      <Reveal as="section" className="container section">
-        <h2 className="section-title">{t("faq.title")}</h2>
-        <div className="faq">
-          {t("faq.items", { returnObjects: true }).map((item, i) => (
-            <details key={i} className="faq-item card">
-              <summary>{item.q}</summary>
-              <p>{item.a}</p>
-            </details>
-          ))}
+      <section className="container work">
+        <div className="work-head">
+          <h2>{t('projects.project1.title')}</h2>
+          <p>{t('stages.text')} <Link to={path('projects')}>{t('stages.link')}</Link></p>
         </div>
-      </Reveal>
+        <PhotoRow photos={stages} prefix="stages" title={t('projects.project1.title')} t={t} />
+      </section>
 
-      <Reveal as="section" className="container section">
-        <div className="approach">
-          <h3>{t("approach.title")}</h3>
-          <p>{t("approach.description")}</p>
-          <Link className="btn btn-gold" to="/biz-kimiz">{t("about.title")} <ArrowRight size={18} aria-hidden="true" /></Link>
+      <section className="container work">
+        <div className="work-head">
+          <h2>{t('seasons.title')}</h2>
+          <p>{t('seasons.text')} <Link to={path('projects')}>{t('seasons.link')}</Link></p>
         </div>
-      </Reveal>
+        <PhotoRow photos={seasons} prefix="seasons" title={t('seasons.title')} t={t} />
+      </section>
+
+      <section className="container know">
+        <div>
+          <h2>{t('process.title')}</h2>
+          <p>{t('process.text')}</p>
+          <a className="know-phone" dir="ltr" href={tel}>{phone}</a>
+        </div>
+        <dl>
+          {t('faq.items', { returnObjects: true }).map((item) => (
+            <div key={item.q}>
+              <dt>{item.q}</dt>
+              <dd>{item.a}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
     </main>
   );
 }

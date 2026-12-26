@@ -70,7 +70,8 @@ function normalizeVideos(videos = []) {
 
 /* --- Page --- */
 export default function Projeler() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const rtl = i18n.dir() === 'rtl';
 
   const projects = [
     {
@@ -87,28 +88,24 @@ export default function Projeler() {
       end: t("projects.project2.endTime"),
       desc: t("projects.project2.desc"),
       images: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => ({ src: `/projects/tarim/${n}.webp` })),
-      videos: [
-        { src: "Jz8ECxTaJks" }
-      ]
+      videos: []
     }
   ];
 
   return (
     <main className="page-projeler">
-      <Seo title={t("projects.projects")} />
-      <section className="container section">
-        <h2 className="section-title">{t("projects.projects")}</h2>
-        <div className="projects">
-          {projects.map((p, i) => (
-            <ProjectCard key={i} project={p} t={t} />
-          ))}
-        </div>
+      <Seo page="projects" />
+      <section className="container page-head">
+        <h1>{t("projects.title")}</h1>
       </section>
+      {projects.map((p, i) => (
+        <ProjectCard key={i} project={p} t={t} rtl={rtl} />
+      ))}
     </main>
   );
 }
 
-function ProjectCard({ project, t }) {
+function ProjectCard({ project, t, rtl }) {
   // String/obj karışık veriyi normalize et
   const imageItems = normalizeImages(project.images);
   const videoItems = normalizeVideos(project.videos);
@@ -118,6 +115,7 @@ function ProjectCard({ project, t }) {
 
   const [isOpen, setIsOpen] = useState(false);
   const [idx, setIdx] = useState(0);
+  const [edge, setEdge] = useState({ start: true, end: false });
 
   const openAt = (i) => { setIdx(i); setIsOpen(true); };
   const close = () => setIsOpen(false);
@@ -134,8 +132,8 @@ function ProjectCard({ project, t }) {
     if (!isOpen) return;
     const onKey = (e) => {
       if (e.key === 'Escape') close();
-      if (e.key === 'ArrowLeft') prev();
-      if (e.key === 'ArrowRight') next();
+      if (e.key === 'ArrowLeft') (rtl ? next : prev)();
+      if (e.key === 'ArrowRight') (rtl ? prev : next)();
     };
     window.addEventListener('keydown', onKey);
     const prevOverflow = document.body.style.overflow;
@@ -144,12 +142,18 @@ function ProjectCard({ project, t }) {
       window.removeEventListener('keydown', onKey);
       document.body.style.overflow = prevOverflow;
     };
-  }, [isOpen, prev, next]);
+  }, [isOpen, prev, next, rtl]);
 
   // Şeridi bir sayfa kadar kaydır (masaüstü okları)
   const scrollRow = (dir) => {
     const el = rowRef.current;
-    if (el) el.scrollBy({ left: dir * el.clientWidth * 0.8, behavior: 'smooth' });
+    if (el) el.scrollBy({ left: (rtl ? -dir : dir) * el.clientWidth * 0.8, behavior: 'smooth' });
+  };
+
+  const onRowScroll = (e) => {
+    const { clientWidth, scrollWidth } = e.currentTarget;
+    const scrollLeft = Math.abs(e.currentTarget.scrollLeft); // sağdan sola yönde negatiftir
+    setEdge({ start: scrollLeft < 8, end: scrollLeft + clientWidth > scrollWidth - 8 });
   };
 
   // Lightbox'ta yatay kaydırma ile önceki/sonraki
@@ -158,25 +162,29 @@ function ProjectCard({ project, t }) {
     if (touchX.current === null) return;
     const dx = e.changedTouches[0].clientX - touchX.current;
     touchX.current = null;
-    if (Math.abs(dx) > 50) (dx < 0 ? next : prev)();
+    if (Math.abs(dx) > 50) ((dx < 0) !== rtl ? next : prev)();
   };
 
   return (
-    <article className="project-card card">
-      <h3>{project.title}</h3>
-      <div className="project-dates">
-        <span><strong>{t("projects.startTime")}</strong> {project.start}</span>
-        <span><strong>{t("projects.endTime")}</strong> {project.end}</span>
+    <article className="project">
+      <div className="container project-head">
+        <div>
+          <h2>{project.title}</h2>
+          <p>{project.desc}</p>
+        </div>
+        <dl>
+          <div><dt>{t("projects.startTime")}</dt><dd>{project.start}</dd></div>
+          <div><dt>{t("projects.endTime")}</dt><dd>{project.end}</dd></div>
+        </dl>
       </div>
-      <p>{project.desc}</p>
 
       {/* --- KART İÇİ KAYDIRILABİLİR MEDYA ŞERİDİ --- */}
       {media.length > 0 && (
         <div className="project-strip">
-          <button className="strip-nav prev" type="button" aria-label={t("common.prev")} onClick={() => scrollRow(-1)}>
-            <ChevronLeft size={18} />
+          <button className="strip-nav prev" type="button" hidden={edge.start} aria-label={t("common.prev")} onClick={() => scrollRow(-1)}>
+            <ChevronLeft size={22} />
           </button>
-          <div className="strip-row" role="list" ref={rowRef}>
+          <div className="strip-row" role="list" ref={rowRef} onScroll={onRowScroll}>
             {media.map((m, i) => (
               <button
                 key={i}
@@ -197,8 +205,8 @@ function ProjectCard({ project, t }) {
               </button>
             ))}
           </div>
-          <button className="strip-nav next" type="button" aria-label={t("common.next")} onClick={() => scrollRow(1)}>
-            <ChevronRight size={18} />
+          <button className="strip-nav next" type="button" hidden={edge.end} aria-label={t("common.next")} onClick={() => scrollRow(1)}>
+            <ChevronRight size={22} />
           </button>
         </div>
       )}
@@ -226,7 +234,6 @@ function ProjectCard({ project, t }) {
                 className="lightbox-img"
                 src={media[idx].src}
                 alt={media[idx].title || `${project.title} ${t('common.image')}`}
-               
               />
             ) : (
               <iframe
@@ -244,7 +251,7 @@ function ProjectCard({ project, t }) {
             <ChevronRight size={28} />
           </button>
 
-          <div className="lightbox-counter" onClick={(e) => e.stopPropagation()}>
+          <div className="lightbox-counter" dir="ltr" onClick={(e) => e.stopPropagation()}>
             {idx + 1} / {media.length}
           </div>
         </div>
