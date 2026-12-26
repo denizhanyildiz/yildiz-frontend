@@ -1,6 +1,6 @@
-# Yıldız Tarım Teknoloji ve İnşaat Tanıtım Sitesi
+# Ata Yıldız Group Tanıtım Sitesi
 
-Bu depo, Yıldız Tarım Teknoloji ve İnşaat için hazırlanmış dört sayfalı (Anasayfa, Projeler, Biz Kimiz, İletişim) tek sayfa uygulamasını (SPA) barındırır. Proje React ve Vite ile geliştirilmiştir; içerik ve stiller tamamen statik olup kolayca özelleştirilebilir.
+Bu depo, Ata Yıldız Group için hazırlanmış dört sayfalı (Anasayfa, Projeler, Biz Kimiz, İletişim) tek sayfa uygulamasını (SPA) barındırır. Proje React ve Vite ile geliştirilmiştir; içerik ve stiller tamamen statik olup kolayca özelleştirilebilir.
 
 ## Özellikler
 - ⚛️ **React + Vite** mimarisi ile hızlı geliştirme ve üretim derlemesi

@@ -5,10 +5,6 @@
     "about": "Biz Kimiz",
     "contact": "İletişim"
   },
-  "home": {
-    "headline": "Yıldız İnşaat’a Hoş Geldiniz",
-    "subtitle": "İnşaatta kalite ve güven."
-  },
   "projects": {
     "title": "Projelerimiz",
     "projects": "Projeler",
@@ -36,7 +32,7 @@
   },
   "about": {
     "title": "Biz Kimiz",
-    "description": "Bursa Nilüfer’de çalışan bir inşaat ve tarım ekibiyiz. Konut inşa ediyor, meyve bahçesi kuruyor, bu bahçelere sulama ve izleme sistemi yapıyoruz.",
+    "description": "Ata Yıldız Group olarak Bursa Nilüfer’de çalışan bir inşaat ve tarım ekibiyiz. Konut inşa ediyor, meyve bahçesi kuruyor, bu bahçelere sulama ve izleme sistemi yapıyoruz.",
     "record": "Bugüne kadar 20’den fazla proje tamamladık ve işlerimizin %98’ini zamanında teslim ettik. 10’dan fazla uzmanla çalışıyoruz. Teslimden sonra da 7 gün 24 saat bize ulaşabilirsiniz.",
     "caption": "Beşevler şantiyesinde döşeme donatısı"
   },
@@ -47,7 +43,7 @@
     "adress": "Konak, Göl Sk. 3A, 16265 Nilüfer/Bursa",
     "phoneLabel": "Telefon",
     "addressLabel": "Adres",
-    "mapTitle": "Yıldız Tarım Teknoloji ve İnşaat konumu",
+    "mapTitle": "Ata Yıldız Group konumu",
     "openMap": "Haritada Aç",
     "call": "Ara",
     "intro": "Projeleriniz için keşif ve teklif almak üzere bize ulaşın.",
@@ -58,7 +54,7 @@
   "actions": {
     "change_language": "Dil"
   },
-  "brand": "Yıldız Tarım Teknoloji ve İnşaat",
+  "brand": "Ata Yıldız Group",
   "yildizDescription": "Bursa merkezli konut inşaatı, meyve bahçesi kurulumu ve akıllı sulama.",
   "mainJobs": "Faaliyet alanlarımız",
   "mainJobDesription": "İnşaat, Tarım ve Teknoloji",
@@ -95,7 +91,7 @@
     "close": "Kapat",
     "image": "görsel",
     "video": "video",
-    "logoAlt": "Yıldız logosu",
+    "logoAlt": "Ata Yıldız Group logosu",
     "rights": "Tüm hakları saklıdır.",
     "menu": "Ana menü"
   },
@@ -153,20 +149,21 @@
   },
   "seo": {
     "home": {
-      "title": "Bursa inşaat firması ve meyve bahçesi kurulumu | Yıldız",
+      "title": "Bursa inşaat firması ve meyve bahçesi kurulumu | Ata Yıldız Group",
       "description": "Bursa Nilüfer’de konut ve bina inşaatı, meyve bahçesi kurulumu ve akıllı sulama. Yerinde keşif ve ilk teklif ücretsiz: +90 532 355 64 53."
     },
     "projects": {
-      "title": "Bursa Beşevler konut inşaatı ve tarım projeleri | Yıldız",
+      "title": "Bursa Beşevler konut inşaatı ve tarım projeleri | Ata Yıldız Group",
       "description": "Bursa Beşevler’deki konut binamızın ve kurduğumuz meyve bahçelerinin fotoğrafları, başlangıç ve bitiş tarihleri."
     },
     "about": {
-      "title": "Biz kimiz: Bursa Nilüfer’de inşaat ve tarım ekibi | Yıldız",
-      "description": "Yıldız Tarım Teknoloji ve İnşaat, Bursa Nilüfer’de konut inşa eden, meyve bahçesi ve sulama sistemi kuran bir ekiptir."
+      "title": "Biz kimiz: Bursa Nilüfer’de inşaat ve tarım ekibi | Ata Yıldız Group",
+      "description": "Ata Yıldız Group, Bursa Nilüfer’de konut inşa eden, meyve bahçesi ve sulama sistemi kuran bir ekiptir."
     },
     "contact": {
-      "title": "İletişim ve ücretsiz keşif, Nilüfer Bursa | Yıldız",
+      "title": "İletişim ve ücretsiz keşif, Nilüfer Bursa | Ata Yıldız Group",
       "description": "İnşaat, tarım ve sulama işleriniz için telefon veya WhatsApp ile teklif alın: +90 532 355 64 53. Konak, Göl Sk. 3A, Nilüfer/Bursa."
     }
-  }
+  },
+  "tagline": "İnşaat, tarım, teknoloji"
 }
