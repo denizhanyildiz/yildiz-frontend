@@ -33,3 +33,10 @@
   .menu a::after { display: none; }
   .menu a.active { color: var(--accent); }
 }
+@media (max-width: 480px) {
+  .nav { gap: .4rem; }
+  .brand { gap: .55rem; }
+  .brand-name { white-space: nowrap; }
+  .brand-name strong { font-size: 1.05rem; }
+  .site-header .brand-name small { display: none; }
+}

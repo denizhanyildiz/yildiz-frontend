@@ -5,10 +5,6 @@
     "about": "About Us",
     "contact": "Contact"
   },
-  "home": {
-    "headline": "Welcome to Yıldız İnşaat",
-    "subtitle": "Quality and reliability in construction."
-  },
   "projects": {
     "title": "Our Projects",
     "projects": "Projects",
@@ -36,7 +32,7 @@
   },
   "about": {
     "title": "Who We Are",
-    "description": "We are a construction and agriculture team working from Nilüfer, Bursa. We build housing, plant orchards, and install irrigation and monitoring in them.",
+    "description": "Ata Yıldız Group is a construction and agriculture team working from Nilüfer, Bursa. We build housing, plant orchards, and install irrigation and monitoring in them.",
     "record": "So far we have completed more than 20 projects and handed over 98% of our work on time. We work with more than 10 specialists. After handover you can still reach us 24 hours a day, 7 days a week.",
     "caption": "Slab reinforcement at the Beşevler site"
   },
@@ -47,7 +43,7 @@
     "adress": "Konak, Göl Sk. 3A, 16265 Nilüfer/Bursa",
     "phoneLabel": "Phone",
     "addressLabel": "Address",
-    "mapTitle": "Location of Yıldız Agriculture Technology & Construction",
+    "mapTitle": "Location of Ata Yıldız Group",
     "openMap": "Open in Maps",
     "call": "Call",
     "intro": "Get in touch for a site survey and a quote for your project.",
@@ -58,7 +54,7 @@
   "actions": {
     "change_language": "Language"
   },
-  "brand": "Yıldız Agriculture Technology & Construction",
+  "brand": "Ata Yıldız Group",
   "yildizDescription": "Housing construction, orchard planting and smart irrigation, based in Bursa.",
   "mainJobs": "What we do",
   "mainJobDesription": "Construction, Agriculture and Technology",
@@ -95,7 +91,7 @@
     "close": "Close",
     "image": "image",
     "video": "video",
-    "logoAlt": "Yıldız logo",
+    "logoAlt": "Ata Yıldız Group logo",
     "rights": "All rights reserved.",
     "menu": "Main menu"
   },
@@ -153,20 +149,21 @@
   },
   "seo": {
     "home": {
-      "title": "Construction and orchard company in Bursa, Turkey | Yıldız",
+      "title": "Construction and orchard company in Bursa, Turkey | Ata Yıldız Group",
       "description": "Housing construction, orchard planting and smart irrigation in Nilüfer, Bursa. Free site survey and first quote: +90 532 355 64 53."
     },
     "projects": {
-      "title": "Housing and agriculture projects in Bursa | Yıldız",
+      "title": "Housing and agriculture projects in Bursa | Ata Yıldız Group",
       "description": "Photos and dates of our housing project in Beşevler, Bursa, and the orchards we have planted."
     },
     "about": {
-      "title": "About us: construction and agriculture team in Bursa | Yıldız",
-      "description": "Yıldız builds housing, plants orchards and installs irrigation systems from Nilüfer, Bursa."
+      "title": "About us: construction and agriculture team in Bursa | Ata Yıldız Group",
+      "description": "Ata Yıldız Group builds housing, plants orchards and installs irrigation systems from Nilüfer, Bursa."
     },
     "contact": {
-      "title": "Contact and free site survey in Bursa | Yıldız",
+      "title": "Contact and free site survey in Bursa | Ata Yıldız Group",
       "description": "Get a quote for construction, agriculture or irrigation by phone or WhatsApp: +90 532 355 64 53. Nilüfer, Bursa."
     }
-  }
+  },
+  "tagline": "Construction, agriculture, technology"
 }
