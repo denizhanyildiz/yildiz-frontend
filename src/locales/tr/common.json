@@ -16,14 +16,14 @@
     "listDescription1": "Sensör ve otomasyonla su tasarrufu sağlayan tarla altyapıları.",
     "listTitle2": "Tarımsal IoT İzleme",
     "listDescription2": "Toprak nemi, sıcaklık ve iklim verilerini gerçek zamanlı takip.",
-    "startTime": "Başlangıç Tarihi:",
-    "endTime": "Bitiş Tarihi:",
+    "startTime": "Başlangıç",
+    "endTime": "Bitiş",
     "ongoing": "Devam Ediyor..",
     "project1": {
-      "title": "Besevler Konut Projesi",
+      "title": "Beşevler Konut Projesi",
       "startTime": "01.02.2024",
       "endTime": "01.12.2024",
-      "desc": "Bursa Besevler bölgesinde modern konut projesi.",
+      "desc": "Bursa Beşevler bölgesinde modern konut projesi.",
       "place": "Bursa/Türkiye"
     },
     "project2": {
@@ -36,20 +36,15 @@
   },
   "about": {
     "title": "Biz Kimiz",
-    "description": "Mühendislik, veri ve saha deneyimini bir araya getiren multidisipliner bir ekibiz. Sahada doğrulanmış, teknoloji destekli çözümler geliştiririz.",
-    "doneProjects": "Tamamlanan Proje",
-    "experiencedTeam": "Uzman Ekip",
-    "delivery": "Zamanında Teslim",
-    "support": "Destek"
+    "description": "Bursa Nilüfer’de çalışan bir inşaat ve tarım ekibiyiz. Konut inşa ediyor, meyve bahçesi kuruyor, bu bahçelere sulama ve izleme sistemi yapıyoruz.",
+    "record": "Bugüne kadar 20’den fazla proje tamamladık ve işlerimizin %98’ini zamanında teslim ettik. 10’dan fazla uzmanla çalışıyoruz. Teslimden sonra da 7 gün 24 saat bize ulaşabilirsiniz.",
+    "caption": "Beşevler şantiyesinde döşeme donatısı"
   },
   "contact": {
     "header": "İletişim",
     "title": "Bizimle iletişime geçin",
-    "email": "info@yildiztarim.com",
     "phoneNumber": "+90 532 355 64 53",
     "adress": "Konak, Göl Sk. 3A, 16265 Nilüfer/Bursa",
-    "sendmail": "E-Posta Gönder",
-    "emailLabel": "E-posta",
     "phoneLabel": "Telefon",
     "addressLabel": "Adres",
     "mapTitle": "Yıldız Tarım Teknoloji ve İnşaat konumu",
@@ -58,40 +53,40 @@
     "intro": "Projeleriniz için keşif ve teklif almak üzere bize ulaşın.",
     "mapLang": "tr",
     "whatsapp": "WhatsApp ile Yazın",
-    "whatsappMessage": "Merhaba, projeniz hakkında bilgi almak istiyorum."
+    "whatsappMessage": "Merhaba, hizmetleriniz hakkında bilgi almak istiyorum."
   },
   "actions": {
     "change_language": "Dil"
   },
   "brand": "Yıldız Tarım Teknoloji ve İnşaat",
-  "yildizDescription": "Tarım, teknoloji ve inşaatta sürdürülebilir ve güvenilir çözümler üreten bir ekip.",
-  "mainJobs": "Ana Faaliyet Alanlarımız",
+  "yildizDescription": "Bursa merkezli konut inşaatı, meyve bahçesi kurulumu ve akıllı sulama.",
+  "mainJobs": "Faaliyet alanlarımız",
   "mainJobDesription": "İnşaat, Tarım ve Teknoloji",
   "approach": {
-    "title": "Yaklaşımımız",
-    "description": "Veri odaklı planlama, kaliteli malzeme, zamanında teslim ve şeffaf iletişim."
+    "description": "Kararları veriye bakarak alır, kaliteli malzeme kullanır, işin her aşamasında sizi bilgilendiririz."
   },
   "languages": {
     "tr": "TR",
     "en": "EN"
   },
   "hero": {
-    "eyebrow": "İnşaat · Tarım · Teknoloji",
-    "cta": "Projelerimizi Keşfedin",
-    "cta2": "Bize Ulaşın"
+    "cta": "Keşif isteyin",
+    "title": "Bursa’da konut inşa ediyor, meyve bahçesi kuruyoruz.",
+    "text": "Bahçelerin sulama ve izleme sistemlerini de biz yapıyoruz. Yerinde keşif ve ilk teklif ücretsiz.",
+    "caption": "Beşevler Konut Projesi, Bursa, 2024"
   },
   "services": {
     "construction": {
       "title": "İnşaat",
-      "desc": "Konut ve yapı projelerinde planlamadan teslimata kadar kaliteli, güvenilir uygulama."
+      "desc": "Konut projelerini planlamadan teslime kadar yürütüyoruz: betonarme, ısı yalıtımı ve cephe."
     },
     "agriculture": {
       "title": "Tarım",
-      "desc": "Endüstriyel ekim, ilaçlama ve verimi artıran modern tarım uygulamaları."
+      "desc": "Meyve bahçesi kuruyoruz. Endüstriyel ekim ve ilaçlama yapıyoruz."
     },
     "technology": {
       "title": "Teknoloji",
-      "desc": "Sensör, otomasyon ve veri destekli akıllı sulama ve izleme çözümleri."
+      "desc": "Akıllı sulama ve tarla izleme kuruyoruz. Toprak nemi, sıcaklık ve iklim verisi sensörlerle takip ediliyor."
     }
   },
   "common": {
@@ -109,28 +104,10 @@
     "back": "Anasayfaya Dön"
   },
   "process": {
-    "title": "Nasıl Çalışıyoruz?",
-    "steps": [
-      {
-        "title": "Keşif",
-        "desc": "Arazi veya yapıyı yerinde inceler, ihtiyacınızı dinleriz."
-      },
-      {
-        "title": "Planlama",
-        "desc": "Bütçe, takvim ve teknik plan birlikte netleştirilir."
-      },
-      {
-        "title": "Uygulama",
-        "desc": "Kaliteli malzeme ve saha ekibiyle işi hayata geçiririz."
-      },
-      {
-        "title": "Teslim",
-        "desc": "Zamanında teslim eder, sonrasında da destek veririz."
-      }
-    ]
+    "title": "İş nasıl başlıyor?",
+    "text": "Bizi arıyorsunuz, araziye veya binaya gelip bakıyoruz. Bütçeyi ve takvimi birlikte netleştirdikten sonra işe başlıyoruz."
   },
   "faq": {
-    "title": "Sık Sorulan Sorular",
     "items": [
       {
         "q": "Hangi bölgelerde hizmet veriyorsunuz?",
@@ -138,7 +115,7 @@
       },
       {
         "q": "Keşif ve teklif ücretli mi?",
-        "a": "Hayır. Keşif ve ilk teklif talebi ücretsizdir; bize telefon, WhatsApp veya e-posta ile ulaşabilirsiniz."
+        "a": "Hayır. Keşif ve ilk teklif ücretsizdir; bize telefon veya WhatsApp ile ulaşabilirsiniz."
       },
       {
         "q": "Hem inşaat hem tarım projesi yapıyor musunuz?",
@@ -153,14 +130,43 @@
   "quote": {
     "title": "Teklif / Keşif Talebi",
     "name": "Ad Soyad",
-    "phone": "Telefon",
-    "email": "E-posta",
     "service": "Hizmet",
     "message": "Mesajınız",
-    "submit": "Talep Gönder",
-    "sending": "Gönderiliyor...",
-    "success": "Talebiniz alındı, en kısa sürede dönüş yapacağız.",
-    "error": "Gönderilemedi. Lütfen tekrar deneyin veya bizi arayın.",
-    "subject": "Teklif talebi"
+    "submit": "WhatsApp’tan gönder",
+    "subject": "Teklif talebi",
+    "note": "WhatsApp açılır, mesajınız hazır yazılmış olur. Göndermeniz yeterli."
+  },
+  "stages": {
+    "text": "Şubat 2024’te başladı, aralıkta bitti.",
+    "link": "Tüm fotoğraflar",
+    "structure": "Donatı",
+    "facade": "Isı yalıtımı ve cephe",
+    "finished": "Tamamlanan bina"
+  },
+  "seasons": {
+    "title": "Meyve bahçeleri",
+    "text": "Kurduğumuz bahçelerden üç mevsim.",
+    "link": "Projeye bakın",
+    "spring": "İlkbahar, çiçek",
+    "summer": "Yaz, hasat öncesi",
+    "winter": "Kış"
+  },
+  "seo": {
+    "home": {
+      "title": "Bursa inşaat firması ve meyve bahçesi kurulumu | Yıldız",
+      "description": "Bursa Nilüfer’de konut ve bina inşaatı, meyve bahçesi kurulumu ve akıllı sulama. Yerinde keşif ve ilk teklif ücretsiz: +90 532 355 64 53."
+    },
+    "projects": {
+      "title": "Bursa Beşevler konut inşaatı ve tarım projeleri | Yıldız",
+      "description": "Bursa Beşevler’deki konut binamızın ve kurduğumuz meyve bahçelerinin fotoğrafları, başlangıç ve bitiş tarihleri."
+    },
+    "about": {
+      "title": "Biz kimiz: Bursa Nilüfer’de inşaat ve tarım ekibi | Yıldız",
+      "description": "Yıldız Tarım Teknoloji ve İnşaat, Bursa Nilüfer’de konut inşa eden, meyve bahçesi ve sulama sistemi kuran bir ekiptir."
+    },
+    "contact": {
+      "title": "İletişim ve ücretsiz keşif, Nilüfer Bursa | Yıldız",
+      "description": "İnşaat, tarım ve sulama işleriniz için telefon veya WhatsApp ile teklif alın: +90 532 355 64 53. Konak, Göl Sk. 3A, Nilüfer/Bursa."
+    }
   }
 }

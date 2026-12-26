@@ -16,14 +16,14 @@
     "listDescription1": "Water-saving farm infrastructures with sensors and automation.",
     "listTitle2": "Agricultural IoT Monitoring.",
     "listDescription2": "Real-time monitoring of soil moisture, temperature, and climate data.",
-    "startTime": "Start Time:",
-    "endTime": "End Time:",
+    "startTime": "Start",
+    "endTime": "End",
     "ongoing": "Ongoing..",
     "project1": {
-      "title": "Besevler Housing Project",
+      "title": "Beşevler Housing Project",
       "startTime": "01.02.2024",
       "endTime": "01.12.2024",
-      "desc": "Modern housing project in the Besevler region of Bursa.",
+      "desc": "Modern housing project in the Beşevler area of Bursa.",
       "place": "Bursa/Turkey"
     },
     "project2": {
@@ -36,20 +36,15 @@
   },
   "about": {
     "title": "Who We Are",
-    "description": "We are a multidisciplinary team combining engineering, data, and field experience. We develop field-validated, technology-enabled solutions.",
-    "doneProjects": " Projects",
-    "experiencedTeam": "Experienced Team",
-    "delivery": "On-time delivery",
-    "support": "After Sales Support"
+    "description": "We are a construction and agriculture team working from Nilüfer, Bursa. We build housing, plant orchards, and install irrigation and monitoring in them.",
+    "record": "So far we have completed more than 20 projects and handed over 98% of our work on time. We work with more than 10 specialists. After handover you can still reach us 24 hours a day, 7 days a week.",
+    "caption": "Slab reinforcement at the Beşevler site"
   },
   "contact": {
     "header": "Contact",
     "title": "Contact Us",
-    "email": "info@yildiztarim.com",
     "phoneNumber": "+90 532 355 64 53",
     "adress": "Konak, Göl Sk. 3A, 16265 Nilüfer/Bursa",
-    "sendmail": "Send E-Mail",
-    "emailLabel": "E-mail",
     "phoneLabel": "Phone",
     "addressLabel": "Address",
     "mapTitle": "Location of Yıldız Agriculture Technology & Construction",
@@ -64,34 +59,34 @@
     "change_language": "Language"
   },
   "brand": "Yıldız Agriculture Technology & Construction",
-  "yildizDescription": "A team that produces sustainable and reliable solutions in agriculture, technology and construction.",
-  "mainJobs": "Our focus work",
+  "yildizDescription": "Housing construction, orchard planting and smart irrigation, based in Bursa.",
+  "mainJobs": "What we do",
   "mainJobDesription": "Construction, Agriculture and Technology",
   "approach": {
-    "title": "Our approach",
-    "description": "Data-driven planning, quality materials, on-time delivery and transparent communication."
+    "description": "We base decisions on data, use quality materials and keep you informed at every stage."
   },
   "language": {
     "tr": "TR",
     "en": "EN"
   },
   "hero": {
-    "eyebrow": "Construction · Agriculture · Technology",
-    "cta": "Explore Our Projects",
-    "cta2": "Contact Us"
+    "cta": "Request a survey",
+    "title": "We build housing and plant orchards in Bursa.",
+    "text": "We also install the irrigation and monitoring systems for those orchards. The site survey and first quote are free.",
+    "caption": "Beşevler Housing Project, Bursa, 2024"
   },
   "services": {
     "construction": {
       "title": "Construction",
-      "desc": "Reliable, high-quality delivery of housing and building projects from planning to handover."
+      "desc": "We run housing projects from planning to handover: concrete, insulation and facade."
     },
     "agriculture": {
       "title": "Agriculture",
-      "desc": "Industrial planting, spraying and modern practices that raise yield."
+      "desc": "We plant orchards and carry out industrial planting and spraying."
     },
     "technology": {
       "title": "Technology",
-      "desc": "Sensor, automation and data-driven smart irrigation and monitoring solutions."
+      "desc": "We install smart irrigation and field monitoring. Sensors track soil moisture, temperature and climate."
     }
   },
   "common": {
@@ -109,28 +104,10 @@
     "back": "Back to Home"
   },
   "process": {
-    "title": "How We Work",
-    "steps": [
-      {
-        "title": "Survey",
-        "desc": "We inspect the land or building on site and listen to your needs."
-      },
-      {
-        "title": "Planning",
-        "desc": "Budget, schedule and technical plan are defined together."
-      },
-      {
-        "title": "Execution",
-        "desc": "Quality materials and our field team bring the plan to life."
-      },
-      {
-        "title": "Handover",
-        "desc": "We deliver on time and keep supporting you afterwards."
-      }
-    ]
+    "title": "How does a job start?",
+    "text": "You call us, and we come to see the land or the building. Once we have agreed the budget and schedule together, we start work."
   },
   "faq": {
-    "title": "Frequently Asked Questions",
     "items": [
       {
         "q": "Which regions do you serve?",
@@ -138,7 +115,7 @@
       },
       {
         "q": "Are surveys and quotes charged?",
-        "a": "No. The site survey and first quote are free; reach us by phone, WhatsApp or e-mail."
+        "a": "No. The site survey and first quote are free; reach us by phone or WhatsApp."
       },
       {
         "q": "Do you do both construction and agriculture projects?",
@@ -153,14 +130,43 @@
   "quote": {
     "title": "Quote / Site Survey Request",
     "name": "Full name",
-    "phone": "Phone",
-    "email": "E-mail",
     "service": "Service",
     "message": "Your message",
-    "submit": "Send Request",
-    "sending": "Sending...",
-    "success": "Your request has been received. We will get back to you shortly.",
-    "error": "Could not send. Please try again or call us.",
-    "subject": "Quote request"
+    "submit": "Send on WhatsApp",
+    "subject": "Quote request",
+    "note": "WhatsApp opens with your message already written. Just press send."
+  },
+  "stages": {
+    "text": "Started in February 2024, finished in December.",
+    "link": "All photos",
+    "structure": "Rebar",
+    "facade": "Insulation and facade",
+    "finished": "Finished building"
+  },
+  "seasons": {
+    "title": "Orchards",
+    "text": "Three seasons from orchards we planted.",
+    "link": "See the project",
+    "spring": "Spring, in blossom",
+    "summer": "Summer, before harvest",
+    "winter": "Winter"
+  },
+  "seo": {
+    "home": {
+      "title": "Construction and orchard company in Bursa, Turkey | Yıldız",
+      "description": "Housing construction, orchard planting and smart irrigation in Nilüfer, Bursa. Free site survey and first quote: +90 532 355 64 53."
+    },
+    "projects": {
+      "title": "Housing and agriculture projects in Bursa | Yıldız",
+      "description": "Photos and dates of our housing project in Beşevler, Bursa, and the orchards we have planted."
+    },
+    "about": {
+      "title": "About us: construction and agriculture team in Bursa | Yıldız",
+      "description": "Yıldız builds housing, plants orchards and installs irrigation systems from Nilüfer, Bursa."
+    },
+    "contact": {
+      "title": "Contact and free site survey in Bursa | Yıldız",
+      "description": "Get a quote for construction, agriculture or irrigation by phone or WhatsApp: +90 532 355 64 53. Nilüfer, Bursa."
+    }
   }
 }

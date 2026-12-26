@@ -1,10 +1,5 @@
-.lang-switcher select {
-  padding: .4rem .7rem; border-radius: 999px;
-  border: 1px solid rgba(255, 255, 255, .35);
-  background: transparent; color: #fff; font-size: .85rem; font-weight: 600; cursor: pointer;
-}
-.lang-switcher select option { color: #16241f; }
-.lang-switcher select:hover { border-color: var(--gold); }
-
-/* iOS, 16px altındaki alanlara odaklanınca sayfayı yakınlaştırır */
-@media (max-width: 640px) { .lang-switcher select { font-size: 16px; padding: .35rem .6rem; } }
+.lang-switcher { display: flex; flex: none; }
+.lang-switcher a { display: grid; place-items: center; min-width: 36px; min-height: 44px; padding: 0 .4rem; text-decoration: none; font-size: .9rem; font-weight: 500; color: var(--muted); }
+.lang-switcher a:hover { color: var(--ink); }
+.lang-switcher a[aria-current] { color: var(--ink); font-weight: 700; }
+@media (max-width: 480px) { .lang-switcher a[aria-current] { display: none; } }

@@ -1,23 +1,22 @@
-import React, { useEffect } from "react";
+import React from "react";
+import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { LANGS, PATHS, pageFromPath } from "../routes.js";
 import "../styles/languageSwitcher.css";
 
+const LABELS = { tr: "TR", en: "EN", ar: "عربي" };
+
+// Bilerek düz bağlantı: sayfa yeni dilde (ve Arapçada sağdan sola) baştan yüklenir.
 export default function LanguageSwitcher() {
   const { i18n, t } = useTranslation();
-  // Tarayıcı "tr-TR" gibi bölgesel kod döndürebilir; select yalnızca "tr"/"en" içerir.
-  const current = (i18n.resolvedLanguage || i18n.language || "tr").slice(0, 2);
-
-  useEffect(() => {
-    document.documentElement.lang = current;
-  }, [current]);
-
+  const page = pageFromPath(useLocation().pathname) || "home";
   return (
-    <div className="lang-switcher">
-      <label htmlFor="lang-select" className="sr-only">{t("actions.change_language")}</label>
-      <select id="lang-select" value={current} onChange={(e) => i18n.changeLanguage(e.target.value)}>
-        <option value="tr">TR</option>
-        <option value="en">EN</option>
-      </select>
+    <div className="lang-switcher" role="group" aria-label={t("actions.change_language")}>
+      {LANGS.map((lang) => (
+        <a key={lang} href={PATHS[lang][page]} lang={lang} hrefLang={lang} aria-current={lang === i18n.language ? "true" : undefined}>
+          {LABELS[lang]}
+        </a>
+      ))}
     </div>
   );
 }

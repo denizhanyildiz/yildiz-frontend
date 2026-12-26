@@ -5,7 +5,7 @@ Bu depo, Yıldız Tarım Teknoloji ve İnşaat için hazırlanmış dört sayfal
 ## Özellikler
 - ⚛️ **React + Vite** mimarisi ile hızlı geliştirme ve üretim derlemesi
 - 🌐 `react-router-dom` ile sayfalar arasında istemci tarafı yönlendirme
-- 🧭 Dil algılama destekli `react-i18next` kurulumu (Türkçe ve İngilizce JSON içerikleri)
+- 🧭 Adrese göre dil seçen `react-i18next` kurulumu (Türkçe, İngilizce ve Arapça JSON içerikleri; Arapçada sağdan sola yerleşim)
 - 🎨 Sayfa bazlı CSS modülerliği (`src/styles`) ile özelleştirilebilir tasarım
 - 📱 Mobil uyumluluk odaklı bileşenler ve başlık navigasyonu
 
@@ -61,11 +61,14 @@ Bu depo, Yıldız Tarım Teknoloji ve İnşaat için hazırlanmış dört sayfal
 
 ## İçerik ve Yerelleştirme
 - Metin içerikleri `src/locales/tr/common.json` ve `src/locales/en/common.json` dosyalarından yüklenir.
-- Yeni bir dil eklemek için ilgili dil kodu ile bir JSON dosyası oluşturun ve `src/i18n.js` içerisinde `resources` ve `supportedLngs` listelerine ekleyin.
-- Tarayıcı dil algılama sırası `localStorage`, `html` etiketinin `lang` özelliği ve `navigator.language` şeklindedir.
+- Dil adresten belirlenir: Türkçe `/`, İngilizce `/en`, Arapça `/ar`. Sayfa adresleri `src/routes.js` içindedir.
+- Yeni dil için JSON dosyasını oluşturun, `src/i18n.js` içindeki `resources` ve `src/routes.js` içindeki `PATHS` alanlarına ekleyin.
+- Google başlıkları ve açıklamaları JSON dosyalarındaki `seo` bölümündedir.
 
 ## Dağıtım
-- `npm run build` komutu `dist/` klasörü altında statik dosyalar üretir. Vercel, Netlify veya herhangi bir statik barındırma hizmeti ile dağıtılabilir.
+- `npm run build` her sayfayı her dilde hazır HTML olarak `dist/` altına yazar, `sitemap.xml` ve `robots.txt` üretir (`scripts/prerender.mjs`).
+- Site adresi Vercel'de kendiliğinden alınır; başka yerde `SITE_URL=https://alanadi.com` ile verin.
+- Vercel, Netlify veya herhangi bir statik barındırma hizmeti ile dağıtılabilir.
 - Vercel için örnek yapılandırma `vercel.json` dosyasında bulunmaktadır.
 
 ## Lisans
