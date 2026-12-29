@@ -1,7 +1,7 @@
 // Derlemenin son adımı: her sayfayı her dilde hazır HTML olarak yazar; sitemap.xml ve robots.txt üretir.
 import fs from 'node:fs';
 import path from 'node:path';
-import { render, PATHS, LANGS, PAGES } from '../dist-ssr/entry-server.js';
+import { render, PATHS, LANGS, PAGES, SERVICE_PAGES } from '../dist-ssr/entry-server.js';
 
 // Vercel'de özel alan adı bağlanınca VERCEL_PROJECT_PRODUCTION_URL kendiliğinden o adres olur.
 const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
@@ -42,6 +42,27 @@ function business(t, trT) {
     },
   };
 }
+
+// Google'ın sonuçlarda gösterdiği site adı; yalnızca alan adının ana sayfasından okunur.
+const website = (trT) => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  '@id': `${SITE}/#site`,
+  name: trT('brand'),
+  alternateName: ['Ata Yildiz Group', new URL(SITE).hostname.replace(/^www\./, '')],
+  url: `${SITE}/`,
+  publisher: { '@id': `${SITE}/#firma` },
+});
+
+const service = (t, page, url) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: t(`servicePages.${page}.name`),
+  description: t(`seo.${page}.description`),
+  url: SITE + url,
+  areaServed: { '@type': 'City', name: 'Bursa' },
+  provider: { '@id': `${SITE}/#firma` },
+});
 
 const faq = (t) => ({
   '@context': 'https://schema.org',
@@ -94,6 +115,8 @@ for (const lang of LANGS) {
       '<meta property="og:image:height" content="630" />',
       '<meta name="twitter:card" content="summary_large_image" />',
       jsonLd(business(t, trT)),
+      ...(url === '/' ? [jsonLd(website(trT))] : []),
+      ...(SERVICE_PAGES.includes(page) ? [jsonLd(service(t, page, url))] : []),
       ...(page === 'home' ? [jsonLd(faq(t))] : []),
     ]);
   }

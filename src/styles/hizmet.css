@@ -1,0 +1,14 @@
+.page-hizmet .page-head { padding-bottom: clamp(2rem, 4vw, 3rem); }
+.page-hizmet .page-head h1 { max-width: 48rem; }
+.page-hizmet .page-head .lead { max-width: 42rem; }
+.page-hizmet .quick { margin-top: .5rem; }
+
+.service-text { padding-bottom: clamp(3rem, 6vw, 5.5rem); }
+.service-text section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: .6rem 2rem; padding: 1.75rem 0; border-top: 1px solid var(--line); }
+.service-text section:last-child { border-bottom: 1px solid var(--line); }
+.service-text h2 { font-size: 1.4rem; line-height: 1.25; }
+.service-text p { margin: 0; max-width: 42rem; }
+
+.service-more { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; padding-bottom: clamp(3.5rem, 7vw, 6rem); }
+
+@media (max-width: 820px) { .service-text section { grid-template-columns: 1fr; } }

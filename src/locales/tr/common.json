@@ -163,7 +163,159 @@
     "contact": {
       "title": "İletişim ve ücretsiz keşif, Nilüfer Bursa | Ata Yıldız Group",
       "description": "İnşaat, tarım ve sulama işleriniz için telefon veya WhatsApp ile teklif alın: +90 532 355 64 53. Konak, Göl Sk. 3A, Nilüfer/Bursa."
+    },
+    "housing": {
+      "title": "Bursa konut inşaatı: betonarme, yalıtım, cephe | Ata Yıldız Group",
+      "description": "Bursa Nilüfer’de planlamadan teslime konut inşaatı. Beşevler’deki örnek binamızı görün, ücretsiz keşif isteyin: +90 532 355 64 53."
+    },
+    "orchard": {
+      "title": "Bursa meyve bahçesi kurulumu ve dikim | Ata Yıldız Group",
+      "description": "Bursa’da meyve bahçesi kurulumu: toprak, fidan ve anaç seçimi, dikim, damla sulama. Araziye ücretsiz keşif: +90 532 355 64 53."
+    },
+    "irrigation": {
+      "title": "Bursa akıllı sulama ve damla sulama sistemi | Ata Yıldız Group",
+      "description": "Bahçe ve tarlalar için toprak nemi sensörlü akıllı sulama kurulumu. Bursa ve çevre illerde ücretsiz keşif: +90 532 355 64 53."
     }
   },
-  "tagline": "İnşaat, tarım, teknoloji"
+  "tagline": "İnşaat, tarım, teknoloji",
+  "servicePages": {
+    "housing": {
+      "name": "Konut inşaatı",
+      "title": "Bursa’da konut inşaatı",
+      "lead": "Konut projelerini planlamadan teslime kadar yürütüyoruz. Betonarme, ısı yalıtımı ve cephe aynı ekibin sorumluluğunda. Yerinde keşif ve ilk teklif ücretsiz.",
+      "photos": [
+        "Döşeme donatısı",
+        "Isı yalıtımı ve cephe iskelesi",
+        "Tamamlanan bina, Beşevler"
+      ],
+      "sections": [
+        {
+          "h": "Planlama ve keşif",
+          "p": "Önce arsaya veya binaya gelip bakıyoruz. Ne yapılacağını, bütçeyi ve takvimi sizinle netleştirmeden işe başlamıyoruz. Arsanın imar durumu, zemini ve şantiyeye ulaşım, maliyeti ve süreyi baştan etkiler; bu yüzden keşif, tekliften önce gelir."
+        },
+        {
+          "h": "Betonarme",
+          "p": "Binanın taşıyıcı sistemi temel, kolon, kiriş ve döşemelerden oluşur. Bursa deprem riski yüksek bir bölgede olduğu için donatının projeye uygun yerleşmesi büyük önem taşır. Donatı beton dökülünce görünmez olur, kontrolü dökümden önce yapılmalıdır."
+        },
+        {
+          "h": "Isı yalıtımı ve cephe",
+          "p": "Dış cephe yalıtımı ısı kaybını azaltır, ısıtma ve soğutma giderini düşürür. Kolon ve kirişlerdeki ısı köprülerini de kapattığı için yoğuşma ve küf riskini azaltır. Yalıtımın üzerine cephe kaplaması ve boya gelir."
+        },
+        {
+          "h": "Örnek iş: Beşevler Konut Projesi",
+          "p": "Bursa Beşevler’deki konut binamıza Şubat 2024’te başladık, aralıkta bitirdik. Donatıdan tamamlanan cepheye kadar her aşamanın fotoğrafını Projeler sayfasında görebilirsiniz."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Keşif ve teklif ücretli mi?",
+          "a": "Hayır. Yerinde keşif ve ilk teklif ücretsizdir."
+        },
+        {
+          "q": "Konut inşaatı ne kadar sürer?",
+          "a": "Süre binanın büyüklüğüne, zemine, ruhsat sürecine ve mevsime göre değişir. Beşevler’deki binamız Şubat–Aralık 2024 arasında tamamlandı."
+        },
+        {
+          "q": "Hangi bölgelerde inşaat yapıyorsunuz?",
+          "a": "Merkezimiz Nilüfer’de. Bursa’da ve çevre illerde çalışıyoruz."
+        },
+        {
+          "q": "Teslimden sonra destek veriyor musunuz?",
+          "a": "Evet, teslimden sonra da bize ulaşabilirsiniz."
+        }
+      ]
+    },
+    "orchard": {
+      "name": "Meyve bahçesi kurulumu",
+      "title": "Bursa’da meyve bahçesi kurulumu",
+      "lead": "Boş araziyi meyve bahçesine dönüştürüyoruz: ekim, sulama ve ilaçlama tek ekipten. Araziye gelip bakıyoruz, keşif ve ilk teklif ücretsiz.",
+      "photos": [
+        "Direkli sistemde ağaç sıraları",
+        "Hasat öncesi meyveler",
+        "Kışın bahçe"
+      ],
+      "sections": [
+        {
+          "h": "Arazi ve toprak",
+          "p": "Meyve bahçesi uzun yıllar kalacak bir yatırımdır, dikimden sonra hatayı düzeltmek zordur. Bu yüzden önce toprağın yapısına, eğime, su kaynağına ve don riskine bakılır. Toprak analizi hem tür seçimini hem gübreleme planını belirler."
+        },
+        {
+          "h": "Tür, çeşit ve anaç seçimi",
+          "p": "Bursa’da ova ile dağ etekleri arasında iklim belirgin biçimde değişir. Aynı tür bir arazide iyi verim verirken birkaç kilometre ötede dondan zarar görebilir. Çeşit ve anaç; toprağa, rakıma, su durumuna ve ürünü nasıl satacağınıza göre seçilir."
+        },
+        {
+          "h": "Dikim düzeni ve destek sistemi",
+          "p": "Sıra arası ve sıra üzeri mesafe, anacın gücüne ve kullanılacak traktöre göre ayarlanır. Sık dikilen bahçelerde ağaçları direk ve tel sistemi taşır. Dikim genellikle ağaçların uykuda olduğu dönemde, geç sonbahar ile erken ilkbahar arasında yapılır."
+        },
+        {
+          "h": "Sulama ve bakım",
+          "p": "Damla sulama hattını dikimle birlikte planlamak, sonradan eklemekten kolaydır. İsterseniz toprak nemi sensörleri ve otomasyon da kuruyoruz. İlk yıllarda düzenli sulama, budama ve ilaçlama ağacın şeklini ve ilerideki verimini belirler."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Meyve bahçesi kurmanın maliyeti nedir?",
+          "a": "Arazinin büyüklüğüne, fidana, dikim sıklığına, direk sistemine ve suyun uzaklığına göre değişir. Araziyi görmeden fiyat vermiyoruz; keşif ve ilk teklif ücretsizdir."
+        },
+        {
+          "q": "Bahçe ne zaman kurulur?",
+          "a": "Açık köklü fidanlar geç sonbahar ile erken ilkbahar arasında dikilir. Arazi hazırlığı daha önce başladığı için dikimden birkaç ay önce görüşmek iyi olur."
+        },
+        {
+          "q": "Bahçe ne zaman ürün verir?",
+          "a": "Türe ve anaca göre değişir. Birçok meyve türü ilk ürününü birkaç yıl içinde verir, tam verime daha sonra ulaşır."
+        },
+        {
+          "q": "Sulama sistemini de siz mi kuruyorsunuz?",
+          "a": "Evet. Sulamayı ve sensörlü izlemeyi de biz kuruyoruz."
+        }
+      ]
+    },
+    "irrigation": {
+      "name": "Akıllı sulama",
+      "title": "Bursa’da akıllı sulama ve tarla izleme",
+      "lead": "Bahçe ve tarlalara sensörlü sulama kuruyoruz. Toprak nemi, sıcaklık ve iklim verisini takip eder, suyu gerektiği zaman verirsiniz.",
+      "photos": [
+        "Genç fidanda damla sulama hattı",
+        "Sıra boyunca sulama borusu",
+        "İlkbaharda sulama hatlı bahçe"
+      ],
+      "sections": [
+        {
+          "h": "Akıllı sulama nedir?",
+          "p": "Sulama kararını takvime göre değil, ölçüme göre veren sistemdir. Topraktaki sensörler nemi ölçer. Nem belirlenen sınırın altına indiğinde sulama başlar, yeterli seviyeye gelince durur."
+        },
+        {
+          "h": "Sistemde neler var?",
+          "p": "Tipik bir kurulumda su kaynağı ve filtre, ana boru, damla hatları, elektrikli vanalar, toprak nemi ve sıcaklık sensörleri ile bunları yöneten bir kontrol ünitesi bulunur. Hangi parçaların gerektiği arazinin büyüklüğüne ve ürüne göre değişir."
+        },
+        {
+          "h": "Ne kazandırır?",
+          "p": "Damla sulama suyu doğrudan kök bölgesine verir, buharlaşma ve yüzey akışı azalır. Ölçüme dayalı sulama hem susuzluğu hem de fazla suyun yol açtığı kök sorunlarını önlemeye yardımcı olur. Vanaları açıp kapatmak için her seferinde araziye gitmeniz de gerekmez."
+        },
+        {
+          "h": "Yeni ve mevcut bahçeler",
+          "p": "Yeni bahçede sulamayı dikimle birlikte planlıyoruz. Mevcut bahçede önce var olan boru hattına, su basıncına ve elektriğe bakılır. Kullanılabilecek parçalar yerinde kalır, eksikler eklenir."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Mevcut damla sulamama sensör eklenebilir mi?",
+          "a": "Çoğu sistemde mümkündür. Boru hattını, basıncı ve vanaları yerinde görmemiz gerekir."
+        },
+        {
+          "q": "Hangi veriler takip ediliyor?",
+          "a": "Toprak nemi, sıcaklık ve iklim verisi sensörlerle takip edilir."
+        },
+        {
+          "q": "Akıllı sulama fiyatı neye göre değişir?",
+          "a": "Arazinin büyüklüğüne, bölge ve sensör sayısına, su kaynağına ve mevcut altyapıya göre değişir. Keşif ve ilk teklif ücretsizdir."
+        },
+        {
+          "q": "Arıza olursa ne yapıyoruz?",
+          "a": "Teslimden sonra da bize telefon veya WhatsApp ile ulaşabilirsiniz."
+        }
+      ]
+    }
+  }
 }

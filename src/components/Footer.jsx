@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Brand from './Brand.jsx';
-import { usePath } from '../routes.js';
+import { SERVICE_PAGES, usePath } from '../routes.js';
 import '../styles/footer.css';
 
 export default function Footer() {
@@ -16,6 +16,11 @@ export default function Footer() {
           <Link to={path('home')} className="brand"><Brand /></Link>
           <p>{t('yildizDescription')}</p>
         </div>
+        <ul>
+          {SERVICE_PAGES.map((page) => (
+            <li key={page}><Link to={path(page)}>{t(`servicePages.${page}.name`)}</Link></li>
+          ))}
+        </ul>
         <ul>
           <li><Link to={path('projects')}>{t('nav.projects')}</Link></li>
           <li><Link to={path('about')}>{t('nav.about')}</Link></li>

@@ -3,12 +3,16 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import Seo from '../components/Seo.jsx';
 import BuildingReveal from '../components/BuildingReveal.jsx';
+import PhotoRow from '../components/PhotoRow.jsx';
 import { usePath } from '../routes.js';
 import '../styles/anasayfa.css';
 
-const services = ['construction', 'agriculture', 'technology'];
+const services = [
+  { key: 'construction', page: 'housing' },
+  { key: 'agriculture', page: 'orchard' },
+  { key: 'technology', page: 'irrigation' },
+];
 
-// w/h: fotoğrafın gerçek ölçüsü; sıra kırpılmadan eşit yüksekliğe oturur.
 const stages = [
   { key: 'structure', src: '/projects/besevler/6.webp', w: 945, h: 1364 },
   { key: 'facade', src: '/projects/besevler/4.webp', w: 945, h: 938 },
@@ -19,19 +23,6 @@ const seasons = [
   { key: 'summer', src: '/projects/tarim/5.webp', w: 1050, h: 1400 },
   { key: 'winter', src: '/projects/tarim/8.webp', w: 654, h: 1400 },
 ];
-
-function PhotoRow({ photos, prefix, title, t }) {
-  return (
-    <div className="photo-row">
-      {photos.map(({ key, src, w, h }) => (
-        <figure key={key} style={{ '--ratio': w / h }}>
-          <img src={src} width={w} height={h} alt={`${title}: ${t(`${prefix}.${key}`)}`} loading="lazy" />
-          <figcaption>{t(`${prefix}.${key}`)}</figcaption>
-        </figure>
-      ))}
-    </div>
-  );
-}
 
 export default function Anasayfa() {
   const { t } = useTranslation();
@@ -58,10 +49,10 @@ export default function Anasayfa() {
       </section>
 
       <section className="container services" aria-label={t('mainJobs')}>
-        {services.map((key) => (
+        {services.map(({ key, page }) => (
           <div key={key}>
             <h2>{t(`services.${key}.title`)}</h2>
-            <p>{t(`services.${key}.desc`)}</p>
+            <p>{t(`services.${key}.desc`)} <Link to={path(page)}>{t(`servicePages.${page}.name`)}</Link></p>
           </div>
         ))}
       </section>
@@ -71,7 +62,7 @@ export default function Anasayfa() {
           <h2>{t('projects.project1.title')}</h2>
           <p>{t('stages.text')} <Link to={path('projects')}>{t('stages.link')}</Link></p>
         </div>
-        <PhotoRow photos={stages} prefix="stages" title={t('projects.project1.title')} t={t} />
+        <PhotoRow photos={stages.map((s) => ({ ...s, caption: t(`stages.${s.key}`) }))} title={t('projects.project1.title')} />
       </section>
 
       <section className="container work">
@@ -79,7 +70,7 @@ export default function Anasayfa() {
           <h2>{t('seasons.title')}</h2>
           <p>{t('seasons.text')} <Link to={path('projects')}>{t('seasons.link')}</Link></p>
         </div>
-        <PhotoRow photos={seasons} prefix="seasons" title={t('seasons.title')} t={t} />
+        <PhotoRow photos={seasons.map((s) => ({ ...s, caption: t(`seasons.${s.key}`) }))} title={t('seasons.title')} />
       </section>
 
       <section className="container know">

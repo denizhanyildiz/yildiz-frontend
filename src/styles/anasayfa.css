@@ -19,6 +19,7 @@
 .services > div:last-child { border-bottom: 1px solid var(--line); }
 .services h2 { font-size: 1.6rem; }
 .services p { margin: 0; font-size: 1.15rem; max-width: 42rem; }
+.services a { color: var(--accent); text-underline-offset: .25em; }
 
 .work { padding-bottom: clamp(3rem, 6vw, 5.5rem); }
 .work-head { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem 2rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
