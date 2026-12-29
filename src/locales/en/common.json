@@ -163,7 +163,159 @@
     "contact": {
       "title": "Contact and free site survey in Bursa | Ata Yıldız Group",
       "description": "Get a quote for construction, agriculture or irrigation by phone or WhatsApp: +90 532 355 64 53. Nilüfer, Bursa."
+    },
+    "housing": {
+      "title": "Housing construction in Bursa, Turkey | Ata Yıldız Group",
+      "description": "Housing construction in Nilüfer, Bursa, from planning to handover. See our Beşevler building and ask for a free survey: +90 532 355 64 53."
+    },
+    "orchard": {
+      "title": "Orchard planting in Bursa, Turkey | Ata Yıldız Group",
+      "description": "Orchard planting in Bursa: soil, variety and rootstock choice, planting and drip irrigation. Free site survey: +90 532 355 64 53."
+    },
+    "irrigation": {
+      "title": "Smart irrigation systems in Bursa, Turkey | Ata Yıldız Group",
+      "description": "Smart irrigation with soil moisture sensors for orchards and fields in Bursa and neighbouring provinces. Free survey: +90 532 355 64 53."
     }
   },
-  "tagline": "Construction, agriculture, technology"
+  "tagline": "Construction, agriculture, technology",
+  "servicePages": {
+    "housing": {
+      "name": "Housing construction",
+      "title": "Housing construction in Bursa",
+      "lead": "We run housing projects from planning to handover. One team is responsible for the concrete frame, the insulation and the facade. The site survey and first quote are free.",
+      "photos": [
+        "Slab reinforcement",
+        "Insulation and facade scaffolding",
+        "Finished building, Beşevler"
+      ],
+      "sections": [
+        {
+          "h": "Planning and survey",
+          "p": "First we come to see the plot or the building. We do not start until the scope, budget and schedule are agreed with you. Zoning, ground conditions and site access affect cost and duration from day one, so the survey comes before the quote."
+        },
+        {
+          "h": "Reinforced concrete",
+          "p": "Foundations, columns, beams and slabs carry the building. Bursa lies in a region of high earthquake risk, so placing the rebar as designed matters a great deal. Once the concrete is poured the rebar is hidden, which is why it has to be checked beforehand."
+        },
+        {
+          "h": "Insulation and facade",
+          "p": "External insulation reduces heat loss and lowers heating and cooling costs. It also covers the thermal bridges at columns and beams, which reduces the risk of condensation and mould. The facade finish and paint go on top."
+        },
+        {
+          "h": "Example: Beşevler Housing Project",
+          "p": "We started our residential building in Beşevler, Bursa in February 2024 and finished it in December. The Projects page has photos of every stage, from rebar to the finished facade."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Are surveys and quotes charged?",
+          "a": "No. The site survey and first quote are free."
+        },
+        {
+          "q": "How long does it take to build?",
+          "a": "It depends on the size of the building, the ground, permits and the season. Our Beşevler building was completed between February and December 2024."
+        },
+        {
+          "q": "Where do you build?",
+          "a": "We are based in Nilüfer and work in Bursa and neighbouring provinces."
+        },
+        {
+          "q": "Do you provide support after handover?",
+          "a": "Yes, you can still reach us after handover."
+        }
+      ]
+    },
+    "orchard": {
+      "name": "Orchard planting",
+      "title": "Orchard planting in Bursa",
+      "lead": "We turn bare land into orchards, with planting, irrigation and spraying handled by one team. We come to see the land; the survey and first quote are free.",
+      "photos": [
+        "Tree rows on a post system",
+        "Fruit before harvest",
+        "The orchard in winter"
+      ],
+      "sections": [
+        {
+          "h": "Land and soil",
+          "p": "An orchard is a long-term investment, and mistakes are hard to fix after planting. That is why soil structure, slope, water source and frost risk are checked first. A soil analysis guides both the choice of species and the fertiliser plan."
+        },
+        {
+          "h": "Species, variety and rootstock",
+          "p": "In Bursa the climate changes noticeably between the plain and the foothills. A species that does well on one plot can suffer frost damage a few kilometres away. Variety and rootstock are chosen to suit the soil, altitude, water supply and how you plan to sell the crop."
+        },
+        {
+          "h": "Spacing and support",
+          "p": "Spacing between and within rows depends on the vigour of the rootstock and the tractor you will use. In dense orchards, posts and wires support the trees. Planting is usually done while the trees are dormant, between late autumn and early spring."
+        },
+        {
+          "h": "Irrigation and care",
+          "p": "It is easier to plan drip lines together with the planting than to add them later. We can also install soil moisture sensors and automation. Regular watering, pruning and spraying in the first years shape the tree and its later yield."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does an orchard cost?",
+          "a": "It depends on the size of the land, the saplings, planting density, the post system and the distance to water. We do not quote without seeing the land; the survey and first quote are free."
+        },
+        {
+          "q": "When is an orchard planted?",
+          "a": "Bare-root saplings are planted between late autumn and early spring. Land preparation starts earlier, so it is best to talk a few months ahead."
+        },
+        {
+          "q": "When will it bear fruit?",
+          "a": "It depends on the species and rootstock. Many fruit trees give a first crop within a few years and reach full yield later."
+        },
+        {
+          "q": "Do you install the irrigation too?",
+          "a": "Yes. We install both the irrigation and the sensor-based monitoring."
+        }
+      ]
+    },
+    "irrigation": {
+      "name": "Smart irrigation",
+      "title": "Smart irrigation and field monitoring in Bursa",
+      "lead": "We install sensor-based irrigation in orchards and fields. You follow soil moisture, temperature and climate data, and water only when it is needed.",
+      "photos": [
+        "Drip line at a young tree",
+        "Irrigation pipe along the row",
+        "Orchard with drip lines in spring"
+      ],
+      "sections": [
+        {
+          "h": "What is smart irrigation?",
+          "p": "It is irrigation that follows measurements instead of a calendar. Sensors in the soil measure moisture. Watering starts when moisture falls below a set limit and stops when it reaches the right level."
+        },
+        {
+          "h": "What is in the system?",
+          "p": "A typical installation has a water source and filter, a main pipe, drip lines, electric valves, soil moisture and temperature sensors, and a controller that runs them. Which parts you need depends on the size of the land and the crop."
+        },
+        {
+          "h": "What do you gain?",
+          "p": "Drip irrigation delivers water straight to the root zone, which reduces evaporation and runoff. Watering by measurement helps prevent both drought stress and the root problems caused by too much water. You also do not have to visit the field every time a valve needs opening."
+        },
+        {
+          "h": "New and existing orchards",
+          "p": "In a new orchard we plan the irrigation together with the planting. In an existing one, the current pipes, water pressure and electricity are checked first. Usable parts stay in place and the missing ones are added."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can sensors be added to my existing drip system?",
+          "a": "In most systems, yes. We need to see the pipes, pressure and valves on site."
+        },
+        {
+          "q": "What data is tracked?",
+          "a": "Sensors track soil moisture, temperature and climate data."
+        },
+        {
+          "q": "What does the price depend on?",
+          "a": "On the size of the land, the number of zones and sensors, the water source and the existing infrastructure. The survey and first quote are free."
+        },
+        {
+          "q": "What if something breaks?",
+          "a": "You can still reach us by phone or WhatsApp after handover."
+        }
+      ]
+    }
+  }
 }

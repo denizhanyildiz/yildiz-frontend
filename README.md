@@ -1,6 +1,6 @@
 # Ata Yıldız Group Tanıtım Sitesi
 
-Bu depo, Ata Yıldız Group için hazırlanmış dört sayfalı (Anasayfa, Projeler, Biz Kimiz, İletişim) tek sayfa uygulamasını (SPA) barındırır. Proje React ve Vite ile geliştirilmiştir; içerik ve stiller tamamen statik olup kolayca özelleştirilebilir.
+Bu depo, Ata Yıldız Group için hazırlanmış yedi sayfalı (Anasayfa, Projeler, Biz Kimiz, İletişim ve üç hizmet sayfası) tek sayfa uygulamasını (SPA) barındırır. Proje React ve Vite ile geliştirilmiştir; içerik ve stiller tamamen statik olup kolayca özelleştirilebilir.
 
 ## Özellikler
 - ⚛️ **React + Vite** mimarisi ile hızlı geliştirme ve üretim derlemesi
@@ -42,6 +42,7 @@ Bu depo, Ata Yıldız Group için hazırlanmış dört sayfalı (Anasayfa, Proje
 │   ├── pages/            # Her rota için sayfa bileşenleri
 │   │   ├── Anasayfa.jsx
 │   │   ├── BizKimiz.jsx
+│   │   ├── Hizmet.jsx    # Üç hizmet sayfasının ortak şablonu
 │   │   ├── Iletisim.jsx
 │   │   └── Projeler.jsx
 │   ├── locales/

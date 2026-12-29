@@ -7,10 +7,14 @@ import Anasayfa from './pages/Anasayfa.jsx';
 import Projeler from './pages/Projeler.jsx';
 import BizKimiz from './pages/BizKimiz.jsx';
 import Iletisim from './pages/Iletisim.jsx';
+import Hizmet from './pages/Hizmet.jsx';
 import NotFound from './pages/NotFound.jsx';
-import { LANGS, PATHS } from './routes.js';
+import { LANGS, PATHS, SERVICE_PAGES } from './routes.js';
 
-const ELEMENTS = { home: <Anasayfa />, projects: <Projeler />, about: <BizKimiz />, contact: <Iletisim /> };
+const ELEMENTS = {
+  home: <Anasayfa />, projects: <Projeler />, about: <BizKimiz />, contact: <Iletisim />,
+  ...Object.fromEntries(SERVICE_PAGES.map((page) => [page, <Hizmet page={page} />])),
+};
 
 function ScrollToTop() {
   const { pathname } = useLocation();

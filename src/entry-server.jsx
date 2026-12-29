@@ -5,7 +5,7 @@ import App from './App.jsx';
 import i18n from './i18n.js';
 import { langFromPath } from './routes.js';
 
-export { PATHS, LANGS, PAGES } from './routes.js';
+export { PATHS, LANGS, PAGES, SERVICE_PAGES } from './routes.js';
 
 // scripts/prerender.mjs tarafından derleme sırasında her adres için çağrılır.
 export async function render(url) {
